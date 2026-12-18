@@ -1,0 +1,34 @@
+# Java / Maven
+springboot/target/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Node / Vue
+vue/node_modules/
+vue/dist/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Uploaded files / temp
+springboot/files/
+springboot/target/
+
+# 演示图片（245MB）
+files/
